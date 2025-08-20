@@ -77,8 +77,8 @@ import { TreatmentStageEntity } from './queue/entities/treatment_stage.entity';
     }),
     TypeOrmModule.forRoot({
       type: 'mysql',
-      host: 'localhost',
-      port: 3306,
+      host: '0.tcp.ap.ngrok.io', //localhost
+      port: 11541, //3306
       username: 'root',
       password: 'root2548',
       database: 'medicalrecords',
