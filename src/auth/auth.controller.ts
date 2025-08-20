@@ -5,7 +5,7 @@ import { CreateNurseDto } from '../nurse/dto/create-nurse.dto';
 import { NurseService } from 'src/nurse/nurse.service';
 import { Response } from 'express';
 import { AuthGuard } from '@nestjs/passport';
-import { FirebaseService } from '../firebase/firebase.service';
+// import { FirebaseService } from '../firebase/firebase.service';
 import { LoginHistoryInterceptor } from './login-history.interceptor';
 import { JwtAuthGuard } from '../auth/jwt-auth.guard';
 
@@ -14,7 +14,7 @@ export class AuthController {
     constructor(
         private authService: AuthService,
         private nurseService: NurseService,
-        private FirebaseService: FirebaseService
+        // private FirebaseService: FirebaseService
     ) { }
 
     // @UseGuards(LocalAuthGuard)
