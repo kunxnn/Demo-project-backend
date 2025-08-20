@@ -10,7 +10,7 @@ import { jwtConstants } from './constants';
 import { NurseModule } from 'src/nurse/nurse.module';
 import { LoginHistory } from '../log/entities/login-history.entity';
 import { FacebookStrategy } from './facebook.strategy';
-import { FirebaseService } from '../firebase/firebase.service';
+// import { FirebaseService } from '../firebase/firebase.service';
 
 @Module({
   imports: [
@@ -23,6 +23,6 @@ import { FirebaseService } from '../firebase/firebase.service';
     TypeOrmModule.forFeature([LoginHistory])
   ],
   controllers: [AuthController],
-  providers: [AuthService, LocalAuthGuard, JwtStrategy,FacebookStrategy,FirebaseService],
+  providers: [AuthService, LocalAuthGuard, JwtStrategy,FacebookStrategy],
 })
 export class AuthModule {}
